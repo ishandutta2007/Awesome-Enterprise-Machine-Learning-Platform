@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform?style=flat-square" alt="GitHub Forks"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -60,7 +60,7 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
 - **[PyTorch (`pytorch/pytorch`)](https://github.com/pytorch/pytorch)** <a href="https://github.com/pytorch/pytorch/stargazers"><img src="https://img.shields.io/github/stars/pytorch/pytorch?style=social&color=white" alt="PyTorch Stars"/></a>  
   Foundational open-source deep learning framework enabling dynamic computation graphs, distributed GPU training, and production deployment via TorchServe and ExecuTorch.
@@ -153,4 +153,4 @@ Contributions are welcome! Open a Pull Request to add or update entries. Keep de
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, valuations, and GitHub star counts are point-in-time estimates as of December 2026 and may change. Always verify current terms on each vendor's official website.
+Pricing, free tier limits, valuations, and GitHub Stars_Counts are point-in-time estimates as of December 2026 and may change. Always verify current terms on each vendor's official website.
