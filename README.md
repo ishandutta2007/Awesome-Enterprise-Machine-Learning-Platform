@@ -132,13 +132,18 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform&type=Date" />
- </picture>
-</a>
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Machine-Learning-Platform&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Machine Learning Platform**! If you find this directory helpful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing updates via Pull Requests
+- 📢 **Sharing** it with your team and the MLOps community
+- ☕ **Buying a coffee / Sponsoring** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
