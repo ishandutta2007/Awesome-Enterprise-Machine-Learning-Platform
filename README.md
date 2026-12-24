@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Machine Learning & Mosaic AI](https://databricks.com)**  
-
-  Unified lakehouse ML and GenAI platform integrating managed MLflow, Unity Catalog Model Registry, Feature Store, AutoML, distributed GPU training, and serverless model serving.
-
-
-
-- **[Amazon SageMaker](https://amazon.com)**  
-
-  Comprehensive AWS cloud machine learning platform offering SageMaker Studio IDEs, Feature Store, HyperPod distributed training clusters, Pipelines CI/CD, and multi-model endpoints.
-
-
-
-- **[Google Cloud Vertex AI](https://google.com)**  
-
-  Unified enterprise AI and ML platform combining custom model training, Vertex AI Pipelines (Kubeflow-compatible), Feature Store, Model Registry, AutoML, and Model Garden.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative Everyday AI and data science platform uniting visual and code-first data preparation, AutoML, MLOps governance, and model monitoring for technical and business teams.
-
-
-
-- **[DataRobot](https://datarobot.com)**  
-
-  Enterprise AI lifecycle platform renowned for automated machine learning (AutoML), time-series forecasting, MLOps deployment governance, and automated drift/bias detection.
-
-
-
-- **[Domino Data Lab](https://domino.ai)**  
-
-  Enterprise MLOps and collaborative research platform providing reproducible cloud workspaces, hybrid multi-cloud GPU orchestration, model governance, and regulated-industry audit trails.
-
-
-
-- **[H2O.ai (H2O Driverless AI & H2O AI Cloud)](https://h2o.ai)**  
-
-  Enterprise AI and AutoML platform delivering automated feature engineering, interpretable machine learning, low-latency MOJO model scoring, and enterprise GenAI apps.
-
-
-
-- **[Weights & Biases (W&B)](https://wandb.ai)**  
-
-  Industry-standard developer-first MLOps platform offering experiment tracking, Sweeps hyperparameter tuning, Artifacts dataset/model versioning, and Weave AI evaluations.
-
-
-
-- **[Comet ML](https://comet.com)**  
-
-  Enterprise ML experimentation and model management platform enabling teams to track code, hyperparameters, metrics, model registries, and production drift across frameworks.
-
-
-
-- **[Valohai](https://valohai.com)**  
-
-  Cloud-agnostic MLOps automation platform orchestrating containerized ML pipelines, version-controlled data/model lineage, and multi-cloud GPU execution without boilerplate SDKs.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Databricks Machine Learning & Mosaic AI](https://databricks.com)** | Unified lakehouse ML and GenAI platform integrating managed MLflow, Unity Catalog Model Registry, Feature Store, AutoML, distributed GPU training, and serverless model serving. | Starts at **$0.07 / DBU** (Model Serving), **$0.15 / DBU** (Jobs), and **$0.40 / DBU** (All-Purpose Compute) + cloud VM costs | **Free Edition (Forever):** Serverless compute only, 1 SQL warehouse, max 5 concurrent jobs, no GPUs.<br>**Free Trial:** 14 days (capped at 50 DBUs/hr). |
+| **[Amazon SageMaker](https://amazon.com)** | Comprehensive AWS cloud machine learning platform offering SageMaker Studio IDEs, Feature Store, HyperPod distributed training clusters, Pipelines CI/CD, and multi-model endpoints. | Starts at **~$0.05/hr** (`ml.t3.medium` Studio), **~$0.23/hr** (`ml.m5.xlarge` training/inference), and **~$0.74/hr** (`ml.g4dn.xlarge` GPU) | **2-Month Free Trial:** 250 hrs/mo Studio (`ml.t3.medium`), 50 hrs/mo training (`ml.m4/m5.xlarge`), 125 hrs/mo inference, 150,000 sec/mo serverless inference, 160 hrs/mo Canvas. |
+| **[Google Cloud Vertex AI](https://google.com)** | Unified enterprise AI and ML platform combining custom model training, Vertex AI Pipelines (Kubeflow-compatible), Feature Store, Model Registry, AutoML, and Model Garden. | Starts at **~$0.08/hr** (CPU Workbench) and **~$0.75+/hr** (deployed endpoint node-hour); GenAI billed per 1M tokens | **90-Day Free Trial:** **$300 in free credits** for new GCP accounts (no permanent always-free tier for Vertex AI endpoints/training). |
+| **[Dataiku](https://dataiku.com)** | Collaborative Everyday AI and data science platform uniting visual and code-first data preparation, AutoML, MLOps governance, and model monitoring for technical and business teams. | Estimated starting at **~$4,000/month** (~$50,000+/year) for commercial deployments (~$100–$5,000+/user/year) | **Free Edition (Forever):** Local desktop/self-hosted for 1 user (no enterprise automation/governance).<br>**Cloud Free Trial:** 14 days (up to 5 users, 4 CPUs / 32 GiB). |
+| **[DataRobot](https://datarobot.com)** | Enterprise AI lifecycle platform renowned for automated machine learning (AutoML), time-series forecasting, MLOps deployment governance, and automated drift/bias detection. | Annual enterprise contracts (custom quote; typically **~$50,000+/year** depending on deployment & compute) | **Free Trial:** 30-day hosted trial with strict caps on model calls and processing compute (no permanent free tier). |
+| **[Domino Data Lab](https://domino.ai)** | Enterprise MLOps and collaborative research platform providing reproducible cloud workspaces, hybrid multi-cloud GPU orchestration, model governance, and regulated-industry audit trails. | Role-based annual enterprise subscription (custom quote; Domino Cloud / Premium / Enterprise tiers) | **No self-serve free tier or free trial**; requires a guided sales demo or Proof of Concept (PoC). |
+| **[H2O.ai (H2O Driverless AI & H2O AI Cloud)](https://h2o.ai)** | Enterprise AI and AutoML platform delivering automated feature engineering, interpretable machine learning, low-latency MOJO model scoring, and enterprise GenAI apps. | Capacity-based annual enterprise bundles (custom quote; historically starting upwards of **~$250,000/year** for multi-GPU bundles) | **Evaluation Trial:** 21–30 day free evaluation license for Driverless AI (Puddle sandbox: 256 GiB storage, auto-shutdown after 30m–4h idle).<br>**Open-Source H2O-3:** Free forever. |
+| **[Weights & Biases (W&B)](https://wandb.ai)** | Industry-standard developer-first MLOps platform offering experiment tracking, Sweeps hyperparameter tuning, Artifacts dataset/model versioning, and Weave AI evaluations. | **Pro Plan:** Starts at **$60/month** (up to 10 seats, 100 GB storage, 1.5 GB/mo Weave ingestion) | **Free Tier (Forever):** Up to 5 model seats, 5 GB total storage (30-day rolling avg), 1 GB/mo Weave data ingestion (Academic: 100 seats, 200 GB). |
+| **[Comet ML](https://comet.com)** | Enterprise ML experimentation and model management platform enabling teams to track code, hyperparameters, metrics, model registries, and production drift across frameworks. | **Pro Plan:** Starts at **$19/month** (up to $39/mo depending on team/MLOps package) | **Free Tier (Forever):** 1 user for MLOps experiment tracking (fair-use data); Opik LLM Cloud free for up to 10 users, 25,000 spans/mo, 60-day retention. |
+| **[Valohai](https://valohai.com)** | Cloud-agnostic MLOps automation platform orchestrating containerized ML pipelines, version-controlled data/model lineage, and multi-cloud GPU execution without boilerplate SDKs. | Starts at **~$350/user/month** (unlimited projects, experiments, pipelines, and deployments; cloud compute billed separately) | **Free Trial:** 14-day free trial with full feature access (no permanent free tier). |
 
 
 
